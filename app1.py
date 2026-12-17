@@ -3,14 +3,15 @@ def get_students():
     students = [
         {"id": 1, "name": "Rahul"},
         {"id": 2, "name": "Priya"},
-        {"id": 3, "name": "Aman"}
+        {"id": 3, "name": "Aman"},
+        {"id": 4, "name": "Akash"}
     ]
 
     return students
 
 
 def main():
-    print("Student Management System version 2")
+    print("Student Management System version 3")
 
     students = get_students()
 
